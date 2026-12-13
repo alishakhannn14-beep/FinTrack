@@ -1,1 +1,2 @@
-first day figuring out how to do the starter code, fixing some extensions, indentation bugs.
+(12/10) First day figuring out how to do the starter code, fixing some extensions, indentation bugs. Going through my code and seeing what was indented wrong fixed the problem.
+(12/11) Adding the Load feature, I connected Option 1 to the file loader and Option 2 to the list of loaded transactions. After I types 2 I was confused as the menu appeared again. I realized the while loop brought it back.
