@@ -8,7 +8,7 @@ A few known limitations are the names used for categories, it has to be specific
 
 # Project Demos
 This shows eight transactions being loaded and viewed
-01 load and view demo.png
+demos/01 load and view demo.png
 
 This shows a 40 dollar budget being set, and showing that some of the monthly transactions go overbudget or not
 ![alt text](image-2.png)
