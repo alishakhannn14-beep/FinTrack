@@ -8,37 +8,37 @@ A few known limitations are the names used for categories, it has to be specific
 
 # Project Demos
 This shows eight transactions being loaded and viewed
-demos/01 load and view demo.png
+![Loading and viewing transactions](<demos/01 load and view demo.png>)
 
 This shows a 40 dollar budget being set, and showing that some of the monthly transactions go overbudget or not
-![alt text](image-2.png)
+![Budget summary](<demos/02 budget summary demo .png>)
 
 This shows transactions being organized by categories and months using a 2D list
-![alt text](image-3.png)
+![Monthly spending matrix](<demos/03 monthly matrix demo .png>)
 
 This shows the matching opposite transaction amounts
-![alt text](image-4.png)
+![Refund and purchase matching](<demos/04 refund matching demo.png>)
 
 This shows the searching transactions by specific dates
-![alt text](image-5.png)
+![Recursive binary search by date](<demos/05 date search demo.png>)
 
 This shows transactions and budget limits being saved to a file
-![alt text](image-6.png)
+![Saving the session](<demos/06 save session demo.png>)
 
 This shows transactions being restored after restarting the program
-![alt text](image-7.png)
+![Loading the saved session](<demos/07 load session demo.png>)
 
 This shows previously saved budget limits being successfully restored
-![alt text](image-8.png)
+![Successfully restored budget limits](<demos/08 restored budget demo.png>)
 
 This shows invalid inputs being rejected before being able to add a transaction
-![alt text](image-9.png)
+![Adding a transaction and input validation](<demos/09 transaction adding and input validation demo.png>)
 
 This shows a report being successfully exported to a text file
-![alt text](image-10.png)
+![Exporting a report to a text file](<demos/10 export report demo.png>)
 
 This shows the exported file having category totals, budget summaries, and the monthly matrix
-![alt text](image-11.png)
+![Full exported FinTrack report](<demos/11 full exported demo report.png>)
 
 
 
