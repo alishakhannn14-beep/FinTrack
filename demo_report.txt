@@ -1,0 +1,21 @@
+===== FinTrack Report =====
+
+Category Summary
+Category Totals:
+Food          -273.00
+Transportation   -35.00
+Income         500.00
+Shopping       -65.00
+
+Monthly Budget Summary:
+Food         12/2026 83.00 / 40.00 (207.50%) OVER BUDGET
+Food         01/2026 50.00 / 40.00 (125.00%) OVER BUDGET
+Food         05/2026 80.00 / 40.00 (200.00%) OVER BUDGET
+Food         10/2026 60.00 / 40.00 (150.00%) OVER BUDGET
+
+Monthly Spending Matrix
+Category         Jan      Feb      Mar      Apr      May      Jun      Jul      Aug      Sep      Oct      Nov      Dec 
+Food          -50.00     0.00     0.00     0.00   -80.00     0.00     0.00     0.00     0.00   -60.00     0.00   -83.00 
+Income          0.00     0.00     0.00   500.00     0.00     0.00     0.00     0.00     0.00     0.00     0.00     0.00 
+Shopping        0.00     0.00     0.00   -65.00     0.00     0.00     0.00     0.00     0.00     0.00     0.00     0.00 
+Transportation    0.00   -35.00     0.00     0.00     0.00     0.00     0.00     0.00     0.00     0.00     0.00     0.00 
