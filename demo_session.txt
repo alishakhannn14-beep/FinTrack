@@ -1,0 +1,11 @@
+[TRANSACTIONS]
+12/26/2026,Coffee,Food,-4.50
+12/22/2026,Coffee refund,Food,4.50
+01/15/2026,Groceries,Food,-50.00
+02/10/2026,Gas,Transportation,-35.00
+05/30/2026,Groceries,Food,-80.00
+12/26/2026,Lunch,Food,-15.00
+04/18/2026,Paycheck,Income,500.00
+04/24/2026,Clothes,Shopping,-65.00
+[BUDGET_LIMITS]
+Food,40.0
